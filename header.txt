@@ -1,0 +1,16 @@
+
+
+
+
+
+
+
+
+
+
+npm->node package manager
+npm init-> to initialize-> package.json-> json-> javascript object notation
+npm init -y
+npm i ->package.lock.json came
+
+
